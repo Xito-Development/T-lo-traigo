@@ -2,6 +2,10 @@
 
 Todas las versiones de T lo traigo. Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/), versiones [semánticas](https://semver.org/lang/es/).
 
+## [0.2.7] - 2026-11-29
+### Corregido
+- Cambiar la contraseña desde Ajustes funciona aunque la sesión se abriera hace días.
+
 ## [0.2.6] - 2026-11-29
 ### Cambiado
 - Seguridad reforzada en cuentas, pagos y vínculos familiares: el código para unir a un familiar se crea en la app y caduca en 15 minutos.
