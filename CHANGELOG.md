@@ -2,6 +2,12 @@
 
 Todas las versiones de T lo traigo. Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/), versiones [semánticas](https://semver.org/lang/es/).
 
+## [0.2.11] - 2026-11-29
+### Corregido
+- Con la letra grande, las etiquetas, chips y botones bajan de línea en vez de aplastarse; la barra inferior muestra solo iconos.
+- Las ventanas emergentes son más anchas (hasta el 92 % de la pantalla) y el texto cabe mejor.
+- Panel de control: ya no aparece un instante la pantalla naranja al arrancar; la actualización abre directamente el instalador al descargarse y el botón de actualizar se ve girar.
+
 ## [0.2.10] - 2026-11-29
 ### Corregido
 - El tamaño de letra elegido se aplica también en los submenús de Ajustes, ventanas y menús desplegables.
