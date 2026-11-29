@@ -2,6 +2,11 @@
 
 Todas las versiones de T lo traigo. Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/), versiones [semánticas](https://semver.org/lang/es/).
 
+## [0.2.10] - 2026-11-29
+### Corregido
+- El tamaño de letra elegido se aplica también en los submenús de Ajustes, ventanas y menús desplegables.
+- Con la letra más grande ya no se descuadran los bloques: el tamaño máximo es algo menor y las opciones de Ajustes se simplifican (icono y título).
+
 ## [0.2.9] - 2026-11-29
 ### Añadido
 - Pedir fuera de horario: se avisa a los repartidores de tu zona y, si alguno puede, te lo lleva (con un cargo extra que fija tu gestor). Si en 15 minutos nadie puede, lo programas para cuando haya reparto, sin el cargo.
