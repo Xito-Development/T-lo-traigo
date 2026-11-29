@@ -2,6 +2,18 @@
 
 Todas las versiones de T lo traigo. Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/), versiones [semánticas](https://semver.org/lang/es/).
 
+## [0.2.9] - 2026-11-29
+### Añadido
+- Pedir fuera de horario: se avisa a los repartidores de tu zona y, si alguno puede, te lo lleva (con un cargo extra que fija tu gestor). Si en 15 minutos nadie puede, lo programas para cuando haya reparto, sin el cargo.
+- La cesta indica cuánto falta para que empiecen los repartidores de tu zona.
+### Cambiado
+- La dirección de entrega es independiente de tus datos: en la cesta eliges el pueblo y la dirección, y el pedido va a los repartidores de ese pueblo.
+- Si el repartidor pide entregar fuera de horario, puedes responder también desde el chat. Si dices que no, no puede volver a pedirlo.
+- Los productos que el repartidor ya ha cogido no se pueden quitar ni cambiar al editar el pedido.
+- El pedido conserva el nombre y el teléfono con los que se hizo, aunque cambies tus datos después.
+### Corregido
+- La app responde más rápido cuando muchas personas la usan a la vez.
+
 ## [0.2.8] - 2026-11-29
 ### Cambiado
 - El gestor puede invitar por correo a otra persona para que le ayude a gestionar su servicio.
