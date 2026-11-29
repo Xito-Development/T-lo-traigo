@@ -2,13 +2,13 @@
 
 Todas las versiones de T lo traigo. Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/), versiones [semánticas](https://semver.org/lang/es/).
 
-## [0.2.5] - 2026-11-25
+## [0.2.6] - 2026-11-29
 ### Cambiado
-- Repartidores: ya no hace falta permitir la ubicación «siempre»; basta con «mientras se usa la app» (solo se usa durante el reparto).
-- Teléfono de ayuda actualizado.
-- Privacidad: se aclara que el servicio es solo para mayores de edad.
+- Seguridad reforzada en cuentas, pagos y vínculos familiares: el código para unir a un familiar se crea en la app y caduca en 15 minutos.
+- Los pedidos ya no se duplican si la conexión falla al enviarlos.
+- Las claves de la app se guardan siempre cifradas en el móvil.
 ### Corregido
-- Las actualizaciones descargadas desde la app comprueban su integridad (SHA-256) antes de instalarse.
+- Las actualizaciones descargadas desde la app comprueban también la firma del instalador.
 
 ## [0.2.4] - 2026-11-22
 ### Añadido
