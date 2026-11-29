@@ -2,6 +2,13 @@
 
 Todas las versiones de T lo traigo. Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/), versiones [semánticas](https://semver.org/lang/es/).
 
+## [0.2.12] - 2026-11-29
+### Corregido
+- Fuera de horario, el repartidor ya no puede salir a repartir (ni entregar ni cobrar) sin el «Sí» del cliente. Antes, si no se había enviado la solicitud, no se comprobaba nada.
+- En los pedidos fuera de horario, la pregunta «¿Te lo llevo ahora?» se envía sola al aceptarlo. Si el cliente dice que no, se programa para la próxima apertura y se quita el cargo (si aún no lo ha pagado).
+### Cambiado
+- Las aceptaciones y rechazos de entrega fuera de horario se ven con avisos grandes y de color (verde aceptado, rojo rechazado), tanto para el cliente como para el repartidor.
+
 ## [0.2.11] - 2026-11-29
 ### Corregido
 - Con la letra grande, las etiquetas, chips y botones bajan de línea en vez de aplastarse; la barra inferior muestra solo iconos.
