@@ -2,6 +2,10 @@
 
 Todas las versiones de T lo traigo. Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/), versiones [semánticas](https://semver.org/lang/es/).
 
+## [0.2.8] - 2026-11-29
+### Cambiado
+- El gestor puede invitar por correo a otra persona para que le ayude a gestionar su servicio.
+
 ## [0.2.7] - 2026-11-29
 ### Corregido
 - Cambiar la contraseña desde Ajustes funciona aunque la sesión se abriera hace días.
