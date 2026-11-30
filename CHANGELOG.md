@@ -2,6 +2,12 @@
 
 Todas las versiones de T lo traigo. Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/), versiones [semánticas](https://semver.org/lang/es/).
 
+## [0.2.13] - 2026-11-30
+### Corregido
+- Panel de control: al arrancar ya no aparece un recuadro naranja vacío (el aviso de simulación salía antes de saber si hacía falta).
+- Panel de control: al actualizar solo gira la flecha, no todo el botón.
+- Panel de control: la búsqueda en el móvil se ve entera, separada de los bordes, con botón para cerrar y filas más grandes.
+
 ## [0.2.12] - 2026-11-29
 ### Corregido
 - Fuera de horario, el repartidor ya no puede salir a repartir (ni entregar ni cobrar) sin el «Sí» del cliente. Antes, si no se había enviado la solicitud, no se comprobaba nada.
