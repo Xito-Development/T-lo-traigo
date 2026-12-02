@@ -2,6 +2,13 @@
 
 Todas las versiones de T lo traigo. Formato: [Keep a Changelog](https://keepachangelog.com/es-ES/), versiones [semánticas](https://semver.org/lang/es/).
 
+## [0.2.14] - 2026-12-03
+### Añadido
+- Insignias de mensajes sin leer: en el botón «Chat» de cada pedido (cliente y repartidor), en la pestaña «Pedidos» y en «Ajustes» para las respuestas de soporte.
+- Aviso a pantalla completa cuando se pierde la conexión con el servidor, con una animación de T lo traigo. Al volver la conexión se cierra solo y se recarga todo el contenido.
+### Cambiado
+- Repartidor: «Pendiente de ti» aparece debajo de «Estás disponible». Al tocar los pedidos nuevos, la pantalla los recorre en orden y cada uno se sacude.
+
 ## [0.2.13] - 2026-11-30
 ### Corregido
 - Panel de control: al arrancar ya no aparece un recuadro naranja vacío (el aviso de simulación salía antes de saber si hacía falta).
